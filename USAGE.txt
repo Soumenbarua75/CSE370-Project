@@ -1,0 +1,23 @@
+# See items with student names (SQL)
+mysql -u admin -p1234 -e "USE studentmarket; SELECT i.name AS item_name, CONCAT(s.first_name, ' ', s.last_name) AS student_name FROM items i JOIN students s ON s.student_id = i.seller_id ORDER BY i.item_id;"
+
+# See items with student names (API)
+curl -s http://localhost:3001/api/items | jq -r '.data.items[] | "\(.name)\t\(.seller_name)"'
+
+# See students (SQL)
+mysql -u admin -p1234 -e "USE studentmarket; SELECT CONCAT(first_name, ' ', last_name) AS student_name FROM students ORDER BY student_id;"
+
+# List tables
+mysql -u admin -p1234 -e "USE studentmarket; SHOW TABLES;"
+
+# Describe a table
+mysql -u admin -p1234 -e "USE studentmarket; DESCRIBE items;"
+
+# View rows from a table
+mysql -u admin -p1234 -e "USE studentmarket; SELECT * FROM items LIMIT 50;"
+
+# Start backend
+cd the-student-market/backend && npm start
+
+# Start frontend
+cd the-student-market/frontend && npm start

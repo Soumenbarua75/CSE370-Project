@@ -1,0 +1,26 @@
+
+> white-cartel-backend@1.0.0 start
+> node server.js
+
+Ignoring invalid configuration option passed to Connection: acquireTimeout. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: timeout. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+Ignoring invalid configuration option passed to Connection: reconnect. This is currently a warning, but in future versions of MySQL2, an error will be thrown if you pass an invalid configuration option to a Connection
+🚀 Server running on port 3001
+📱 Environment: development
+🔗 Health check: http://localhost:3001/health
+✅ Database connected successfully
+[0mGET /api/health [33m404[0m 1.764 ms - 45[0m
+[0mGET /api/items/categories/list [32m200[0m 24.210 ms - 854[0m
+[0mGET /api/items?limit=8&sortBy=date_desc [32m200[0m 50.716 ms - -[0m
+[0mOPTIONS /api/auth/login [32m200[0m 1.527 ms - 0[0m
+[0mPOST /api/auth/login [33m401[0m 167.467 ms - 49[0m
+[0mGET /api/items [32m200[0m 5.452 ms - 4138[0m
+[0mGET /api/items?limit=8&sortBy=date_desc [0m-[0m - ms - -[0m
+[0mGET /api/items?limit=8&sortBy=date_desc [32m200[0m 5.384 ms - -[0m
+[0mGET /api/items/categories/list [36m304[0m 83.300 ms - -[0m
+[0mGET /api/items?sortBy=date_desc&limit=50 [32m200[0m 59.448 ms - -[0m
+[0mGET /api/items?limit=4 [32m200[0m 29.187 ms - 2049[0m
+[0mGET /api/items/categories/list [36m304[0m 454.797 ms - -[0m
+[0mGET /api/items?limit=4&sortBy=date_desc [32m200[0m 564.370 ms - -[0m
+[0mGET /api/items?sortBy=date_desc&limit=50 [32m200[0m 8.832 ms - -[0m
+SIGTERM received. Shutting down gracefully...
