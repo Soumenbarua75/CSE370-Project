@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # The Student Market - E-Commerce System
 
 A complete e-commerce system for student marketplace with advanced features.
@@ -186,7 +186,13 @@ PORT=5000
 ## 📄 License
 
 This project is licensed under the MIT License.
-=======
+
 # CSE370-Project
 It's my CSE370 Project ,  Database Management System project .
->>>>>>> ec5fc66475916646a295dea953a8dcbdff8e4191
+ec5fc66475916646a295dea953a8dcbdff8e4191
+
+HEAD
+(Your local project description)
+(The description currently on GitHub)
+[commit ID]
+ab1a56fc9b140949dd53f9a698202711e832c0ab
